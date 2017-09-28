@@ -1,4 +1,4 @@
-**name**|**address (cn)**|**website**|**contact person**|**email**|**wechat**
+**name**|**address**|**website**|**contact person**|**email**|**wechat**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 segmaker|赛格创客中心|www.segmaker.com|jay|yangj@segsy.com.cn|youngjay
 abi|深圳市福田区华强路口华强电子市场2号楼7楼|http://abistation.com/|ryan|1433768997@qq.com|ryanliang98
