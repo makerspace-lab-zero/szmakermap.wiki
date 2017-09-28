@@ -1,5 +1,4 @@
-
-Images from Shenzhen map for makers (Maker week)
+Shenzhen map for makers (Maker week 2016)
 https://github.com/lab0x0/szmakermap/issues/1
 
 ![nppacoby76w3ng-j0wguu_zlku6hlihgjrmkbdo-nptrc4usbaf6-nd29nx3_tazbviuxg s2048](https://user-images.githubusercontent.com/415928/30963461-220ed7f0-a456-11e7-97fd-c762987f3d69.png)
@@ -13,3 +12,13 @@ https://github.com/lab0x0/szmakermap/issues/1
 ![7o9windmbubjhqohpugifoepw9r-the-mvxitg7zgzcbrxltyxknstenp5nlgkqga4bzrq s2048](https://user-images.githubusercontent.com/415928/30963458-2209c4d6-a456-11e7-854e-b4dccc49fccf.png)
 
 ![a8leaiei4eg_fsrclhiinvli7xrlv-zmpaxvvnfjzt5gtj9aicuqjr_wxpvcgf6vlya97w s2048](https://user-images.githubusercontent.com/415928/30963462-220fd48e-a456-11e7-84a6-873408ab4eac.png)
+
+***
+
+Shenzhen map for makers (Maker week 2017)
+
+https://twitter.com/shenzhencity/status/910050769864351744
+
+![dkemt-tu8aegtv-](https://user-images.githubusercontent.com/415928/30963787-787c6854-a457-11e7-9172-fb3319f5fd4f.jpg)
+
+
