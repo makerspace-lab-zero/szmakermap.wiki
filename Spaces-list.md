@@ -44,7 +44,7 @@ Contact: Jay, yangj@segsy.com.cn, wechat: youngjay
 ## ABI  
 Address: 深圳市福田区华强路口华强电子市场2号楼7楼  
 Site: http://abistation.com  
-Contact: Ryan, 1433768997@qq.com, wechat: ryanliang98  
+Contact: Ryan, 1433768997@qq.com, wechat: ryanliang98, Jim, ameklj@gmail.com, wechat: ameklj
 
 ## SZDIY  
 Address: 深圳市南山区  
