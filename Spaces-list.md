@@ -8,8 +8,14 @@ Contact:
 ## LAB ZERO  
 Address: 深圳南山区南头街道麻雀岭工业区m10栋4号楼一楼 零空间 (LAB ZERO)  
 Site: https://lab0x0.com  
-Contact: 0xff@lab0x0.com  
+Contact: Alex, 0xff@lab0x0.com, wechat: targence  
 
+
+## x-Factory  
+## 柴火创客  
+## 众创工场  
+## Troublemaker  
+## HAX  
 
 ## SEG Maker  
 Address:赛格创客中心  
@@ -30,8 +36,3 @@ Contact: szdiyadm@gmail.com
 Address: 深圳市福田保税区市花路花样年福年广场中芬设计园B4栋531  
 Site: http://szoil.org  
 Contact: support@szoil.org, wechat: vanlee003  
-
-## Fablab in Longgang  
-Address:圳市龙岗区中心城城市花园二期楼商铺680号  
-Site:  
-Contact: danny, wechat: dannyonly1105  
