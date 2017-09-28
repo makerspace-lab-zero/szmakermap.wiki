@@ -61,13 +61,4 @@ tianan cloud park makerspace
 ic design makerspace  
 shenzhen future makerspace  
 china south city e-commerce makerspace  
-intelligent manufacturing makerspace  
-
-
-## Fablab in Longgang  
-Address:圳市龙岗区中心城城市花园二期楼商铺680号  
-Site:  
-Contact: danny, wechat: dannyonly1105  
-
-***
-
+intelligent manufacturing makerspac
