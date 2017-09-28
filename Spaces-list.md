@@ -4,31 +4,40 @@ Site:
 Contact:  
 
 ***
-
 ## LAB ZERO  
 Address: 深圳南山区南头街道麻雀岭工业区m10栋4号楼一楼 零空间 (LAB ZERO)  
 Site: https://lab0x0.com  
 Contact: Alex, 0xff@lab0x0.com, wechat: targence  
+***
 
+## x.Factory  
+Address:  
+Site: https://www.xfactory.io  
+Contact: Violet, wechat: violet219318
 
-## x-Factory  
-
-## 柴火创客 
+## ChaiHuo 柴火创客  
 Address:  
 Site: http://www.chaihuo.org  
 Contact: Violet, wechat: violet219318  
 
-## 众创工场  
+## FABO “数制”工坊-深圳站  
+Address: No 680 Jixiang Rd. (near Longpi Xi Road), Longgang District, Shenzhen , China, 518172, China  
+Site:  
+Contact: Junfeng Ding, dingjunfeng@gmail.com, 18621832152
 
-## Troublemaker  
+
+## Trouble Maker  
 Address:  
 Site: https://troublemaker.site  
 Contact: Henk, wechat: protopro  
 
 ## HAX  
+Address:  
+Site: https://hax.co  
+Contact: 
 
-## SEG Maker  
-Address:赛格创客中心  
+## SEGMaker  
+Address:深圳市福田区赛格创客中心  
 Site: http://www.segmaker.com  
 Contact: Jay, yangj@segsy.com.cn, wechat: youngjay  
 
@@ -38,11 +47,11 @@ Site: http://abistation.com
 Contact: Ryan, 1433768997@qq.com, wechat: ryanliang98  
 
 ## SZDIY  
-Address: 深圳市南山区白石洲沙河工业区41栋301室  
+Address: 深圳市南山区  
 Site: https://szdiy.org  
 Contact: Terry, szdiyadm@gmail.com, wechat: terrytete 
 
 ## SZOIL  
 Address: 深圳市福田保税区市花路花样年福年广场中芬设计园B4栋531  
 Site: http://szoil.org  
-Contact: support@szoil.org, wechat: vanlee003  
+Contact: Vicky Xie, vicky.xie@szoil.org, wechat: huiqi-xie
