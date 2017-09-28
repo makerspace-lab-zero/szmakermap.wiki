@@ -1,5 +1,5 @@
 ## Space  
-Address:  
+Address:
 Site:  
 Contact:  
 
@@ -21,7 +21,7 @@ Site: http://www.chaihuo.org
 Contact: Violet, wechat: violet219318  
 
 ## FABO “数制”工坊-深圳站  
-Address: No 680 Jixiang Rd. (near Longpi Xi Road), Longgang District, Shenzhen , China, 518172, China  
+Address: No 680 Jixiang Rd. (near Longpi Xi Road), Longgang District 
 Site:  
 Contact: Junfeng Ding, dingjunfeng@gmail.com, 18621832152
 
@@ -37,7 +37,7 @@ Site: https://hax.co
 Contact: 
 
 ## SEGMaker  
-Address:深圳市福田区赛格创客中心  
+Address: 深圳市福田区赛格创客中心  
 Site: http://www.segmaker.com  
 Contact: Jay, yangj@segsy.com.cn, wechat: youngjay  
 
