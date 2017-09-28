@@ -12,9 +12,19 @@ Contact: Alex, 0xff@lab0x0.com, wechat: targence
 
 
 ## x-Factory  
-## 柴火创客  
+
+## 柴火创客 
+Address:  
+Site: http://www.chaihuo.org  
+Contact: Violet, wechat: violet219318  
+
 ## 众创工场  
+
 ## Troublemaker  
+Address:  
+Site: https://troublemaker.site  
+Contact: Henk, wechat: protopro  
+
 ## HAX  
 
 ## SEG Maker  
@@ -30,7 +40,7 @@ Contact: Ryan, 1433768997@qq.com, wechat: ryanliang98
 ## SZDIY  
 Address: 深圳市南山区白石洲沙河工业区41栋301室  
 Site: https://szdiy.org  
-Contact: szdiyadm@gmail.com  
+Contact: Terry, szdiyadm@gmail.com, wechat: terrytete 
 
 ## SZOIL  
 Address: 深圳市福田保税区市花路花样年福年广场中芬设计园B4栋531  
