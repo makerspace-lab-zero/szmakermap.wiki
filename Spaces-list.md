@@ -21,10 +21,9 @@ Site: http://www.chaihuo.org
 Contact: Violet, wechat: violet219318  
 
 ## FABO “数制”工坊-深圳站  
-Address: No 680 Jixiang Rd. (near Longpi Xi Road), Longgang District   
+Address: 深圳市龙岗区中心城城市花园二期楼商铺680号  
 Site:  
-Contact: Junfeng Ding, dingjunfeng@gmail.com, 18621832152
-
+Contact: Junfeng Ding, dingjunfeng@gmail.com, 18621832152，Danny, wechat: dannyonly1105
 
 ## Trouble Maker  
 Address:  
