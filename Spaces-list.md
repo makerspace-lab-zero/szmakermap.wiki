@@ -62,21 +62,3 @@ Contact:
 
 
 I makerbase Dolphine
-maker academy (Chinese academy of sciences)
-www.makercas.com 
-
-
-中科创客学院
-思微SimplyWork
-柴火空间
-开放制造空间 1.0
-深职院创客创业园
-深圳大学中英科技创新孵化器
-开源创客坊
-众创工厂
-南里工坊
-SZDY
-哈工大青年创客空间
-三 Xxxxx 创客岛
-开放制造空间 2.0
-创客工场
