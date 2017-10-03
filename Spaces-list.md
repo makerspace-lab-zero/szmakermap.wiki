@@ -8,14 +8,13 @@
   },
   "properties": {
     "category": "makerspaces",
-    "opening_hours": "null",
+    "opening_hours": null,
     "url": "https://lab0x0.com",
     "contacts": "Alex, 0xff@lab0x0.com, wechat: targence",    
     "en": {
       "name": "LAB ZERO",
       "description": "LAB ZERO is non-profit makers community and a genuine makerspace in Shenzhen",
-      "address": null
-          
+      "address": null   
     },
     "zh": {
       "name": "零空间",
