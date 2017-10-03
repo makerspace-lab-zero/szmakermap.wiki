@@ -8,15 +8,20 @@
   },
   "properties": {
     "category": "makerspaces",
-    "name_en": "LAB ZERO",
-    "name_cn": "零空间",
-    "description_en": "LAB ZERO is non-profit makers community and a genuine makerspace in Shenzhen",
-    "description_cn": null,
-    "address_cn": "深圳南山区南头街道麻雀岭工业区m10栋4号楼一楼 零空间 (LAB ZERO)",
-    "address_en": null,
-    "opening_hours": "null"
+    "opening_hours": "null",
     "url": "https://lab0x0.com",
-    "contacts": "Alex, 0xff@lab0x0.com, wechat: targence"
+    "contacts": "Alex, 0xff@lab0x0.com, wechat: targence",    
+    "en": {
+      "name": "LAB ZERO",
+      "description": "LAB ZERO is non-profit makers community and a genuine makerspace in Shenzhen",
+      "address": null
+          
+    },
+    "zh": {
+      "name": "零空间",
+      "description": null,
+      "address": "深圳南山区南头街道麻雀岭工业区m10栋4号楼一楼 零空间 (LAB ZERO)"
+    }
   }
 }
 ```
