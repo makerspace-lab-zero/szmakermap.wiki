@@ -1,14 +1,3 @@
-## Space  
-Address:
-Site:  
-Contact:  
-
-***
-## LAB ZERO  
-Address: 深圳南山区南头街道麻雀岭工业区m10栋4号楼一楼 零空间 (LAB ZERO)  
-Site: https://lab0x0.com  
-Contact: Alex, 0xff@lab0x0.com, wechat: targence  
-***
 
 ## x.Factory  
 Address:  
@@ -19,11 +8,6 @@ Contact: Violet, wechat: violet219318
 Address:  
 Site: http://www.chaihuo.org  
 Contact: Violet, wechat: violet219318  
-
-## FABO “数制”工坊-深圳站  
-Address: 深圳市龙岗区中心城城市花园二期楼商铺680号  
-Site:  
-Contact: Junfeng Ding, dingjunfeng@gmail.com, 18621832152，Danny, wechat: dannyonly1105
 
 ## Trouble Maker  
 Address:  
@@ -40,13 +24,8 @@ Address: 深圳市福田区赛格创客中心
 Site: http://www.segmaker.com  
 Contact: Jay, yangj@segsy.com.cn, wechat: youngjay  
 
-## ABI  
-Address: 深圳市福田区华强路口华强电子市场2号楼7楼  
-Site: http://abistation.com  
-Contact: Ryan, 1433768997@qq.com, wechat: ryanliang98, Jim, ameklj@gmail.com, wechat: ameklj
-
 ## SZDIY  
-Address: 深圳市南山区  
+Address: 
 Site: https://szdiy.org  
 Contact: Terry, szdiyadm@gmail.com, wechat: terrytete 
 
