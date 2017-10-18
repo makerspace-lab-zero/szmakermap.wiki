@@ -97,3 +97,14 @@ http://www.ckzjtv.com/chuangkekongjian/386.html
 http://www.makersz.com/ （？）  
 
 
+## FABO “数制”工坊-深圳站  
+Address: 深圳市龙岗区中心城城市花园二期楼商铺680号  
+Site:  
+Contact: Junfeng Ding, dingjunfeng@gmail.com, 18621832152，Danny, wechat: dannyonly1105
+
+## ABI  
+Address: 深圳市福田区华强路口华强电子市场2号楼7楼  
+Site: http://abistation.com  
+Contact: Ryan, 1433768997@qq.com, wechat: ryanliang98, Jim, ameklj@gmail.com, wechat: ameklj
+
+
