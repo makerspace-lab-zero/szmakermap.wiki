@@ -1,13 +1,16 @@
 ![nppacoby76w3ng-j0wguu_zlku6hlihgjrmkbdo-nptrc4usbaf6-nd29nx3_tazbviuxg s2048](https://user-images.githubusercontent.com/415928/30963461-220ed7f0-a456-11e7-97fd-c762987f3d69.png)
 
 1  
-中科创客学院  
-http://www.makercas.com/  
+中科创客学院  Shenzhen CAS Maker Institutes
+http://www.makercas.com/
+Incubator & Accelerator
+Location: 114.011645,22.601588
+
 
 2  
 思微SimplyWork  
 https://www.simplywork.cn/  
-Cooworking  
+Co-working  
 
 3  
 柴火空间  
@@ -21,13 +24,13 @@ Already closed
 5  
 深职院创客创业园  
 http://www.szu.edu.cn/xysh/cyy.htm  
-Look like a private space  
+Look like only for students
 
 6  
 深圳大学中英科技创新孵化器  
 https://doc.sanwenba.com/p/61fqrbw.html  
 http://www.uclantsl.com/mobile/info-detail.php?InfoId=41  
-Look like a private space  
+Look like only for students 
 
 7  
 开源创客坊  
@@ -36,18 +39,23 @@ Look like already closed
 
 8  
 众创工厂  
-Didn't find  
+长虹公司 
+WeChat ID：welmaker
+Incubator & Accelerator
 
 9  
-南里工坊  
+南荔工坊  
 kids education  
 
 10  
-SZDY  
+SZDIY  
+http://szdiy.org/
+Location: 113.949039,22.548548
 Already have in the list  
 
 11  
 哈工大青年创客空间  
+Look like only for students 
 Didn't find  
 
 12  
@@ -56,8 +64,18 @@ http://www.3nod.com.cn/NewShow.php?cid=9&id=379
 Look like a private space  
 
 13  
-开放制造空间 2.0  
-Look like already closed  
+麻雀岭创客吧 Maker space or co-working space / 深圳湾智能硬件孵化器 Incubator & Accelerator
+
+深圳市道生壹创客空间有限公司（Company）
+
+WeChat Id: daoshengyimakerbar
+
+14 
+天诚商务互联网信息创客空间
+
+15
+旺田商务众创空间
+
 
 14  
 创客工场  
