@@ -63,19 +63,76 @@ Didn't find
 http://www.3nod.com.cn/NewShow.php?cid=9&id=379  
 Look like a private space  
 
-13  
+13 & 15
 麻雀岭创客吧 Maker space or co-working space / 深圳湾智能硬件孵化器 Incubator & Accelerator
-
 深圳市道生壹创客空间有限公司（Company）
-
 WeChat Id: daoshengyimakerbar
 
 14 
 天诚商务互联网信息创客空间
+Co-working space
+WeChat: 盛世天城商务中心
 
-15
+16
 旺田商务众创空间
+Address: 深圳市南山区南海大道西桃园路西海明珠花园F座11楼
+Can't find it
 
+17 
+Wedo联合创业社
+Co-working Space
+WeChat ID: wedounion
+8 place in Shenzhen
+
+18
+悟空间
+Co-working Space
+WeChat ID: WKJ-wuspace
+
+19
+硬蛋
+Company
+WeChat ID: hardeggs
+
+20
+启迪K栈众创空间
+Incubator & Accelerator
+WeChat ID: tuskspace
+
+21
+创客基地
+http://www.makersz.com/
+Incubator & Accelerator
+
+22
+比特咖啡创客空间
+http://jclive.tv/Case/1345.htm
+We don't know what is it.
+
+23
+泰智会
+http://tzh.space/
+Maybe Co-working Space
+
+24
+中科创梦
+Compony
+http://www.zkcmeng.com/
+
+25
+3D打印创客空间
+Can't find it
+
+26
+源泉汇
+Incubator & Accelerator
+WeChat ID: YQHCYFHQ
+
+27
+飞马旅
+Incubator & Accelerator
+http://www.feimalv.com/space/33 
+WeChat ID: feimalv9927
 
 14  
 创客工场  
