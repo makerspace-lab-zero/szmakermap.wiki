@@ -1,35 +1,4 @@
-
-## x.Factory  
-Address:  
-Site: https://www.xfactory.io  
-Contact: Violet, wechat: violet219318
-
-## ChaiHuo 柴火创客  
-Address:  
-Site: http://www.chaihuo.org  
-Contact: Violet, wechat: violet219318  
-
-## Trouble Maker  
-Address:  
-Site: https://troublemaker.site  
-Contact: Henk, wechat: protopro  
-
 ## HAX  
 Address:  
 Site: https://hax.co  
 Contact: 
-
-## SEGMaker  
-Address: 深圳市福田区赛格创客中心  
-Site: http://www.segmaker.com  
-Contact: Jay, yangj@segsy.com.cn, wechat: youngjay  
-
-## SZDIY  
-Address: 
-Site: https://szdiy.org  
-Contact: Terry, szdiyadm@gmail.com, wechat: terrytete 
-
-## SZOIL  
-Address: 深圳市福田保税区市花路花样年福年广场中芬设计园B4栋531  
-Site: http://szoil.org  
-Contact: Vicky Xie, vicky.xie@szoil.org, wechat: huiqi-xie
