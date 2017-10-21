@@ -1,17 +1,5 @@
-Shenzhen map for makers (Maker week 2016)
+Shenzhen map for makers
 https://github.com/lab0x0/szmakermap/issues/1
-
-![nppacoby76w3ng-j0wguu_zlku6hlihgjrmkbdo-nptrc4usbaf6-nd29nx3_tazbviuxg s2048](https://user-images.githubusercontent.com/415928/30963461-220ed7f0-a456-11e7-97fd-c762987f3d69.png)
-
-![gzwuavdzqlukgrsusdulbcuorakbytxqw2rtomum159pcam8wrju2fvrrrsz5wfvq-sstw s2048](https://user-images.githubusercontent.com/415928/30963457-22096b62-a456-11e7-966b-c98eb13ca135.png)
-
-![2vnpfu8fzk4cktl5rvsy14ugs9vlr4wdhji2cm2ytyp80rlqbo_urapm24vrwbftge9qla s2048](https://user-images.githubusercontent.com/415928/30963459-2209f21c-a456-11e7-8252-1adab320efa2.png)
-
-![umstt0ynn3iym3f5glfyhyzjftrmhfzmbf35mxma_xn6fbi-oyq9jhkpjd6yuv4mpkv2vq s2048](https://user-images.githubusercontent.com/415928/30963460-220dbdde-a456-11e7-8ec0-fbce161d9594.png)
-
-![7o9windmbubjhqohpugifoepw9r-the-mvxitg7zgzcbrxltyxknstenp5nlgkqga4bzrq s2048](https://user-images.githubusercontent.com/415928/30963458-2209c4d6-a456-11e7-854e-b4dccc49fccf.png)
-
-![a8leaiei4eg_fsrclhiinvli7xrlv-zmpaxvvnfjzt5gtj9aicuqjr_wxpvcgf6vlya97w s2048](https://user-images.githubusercontent.com/415928/30963462-220fd48e-a456-11e7-84a6-873408ab4eac.png)
 
 ***
 
